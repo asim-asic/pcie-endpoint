@@ -1,0 +1,19 @@
+# Simulation binaries
+sim/*
+
+# Waveforms
+waves/*.vcd
+
+# GTKWave save files
+*.gtkw
+
+# Temporary files
+*.log
+*.out
+*.vvp
+
+# Generated simulator files
+*.vcd
+modelsim.ini
+transcript
+work/

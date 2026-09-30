@@ -1,0 +1,13 @@
+1. Created "pcie_tlp_parser.sv" file
+2. Compile using Icarus [ cmd: iverilog -g2012 -o parser_sim pcie_tlp_parser.sv" ]
+
+3. Created "tb_pcie_tlp_parser.sv" file
+4. Compile using Icarus [ cmd: iverilog -g2012 -o parser_sim pcie_tlp_parser.sv tb_pcie_tlp_parser.sv]
+
+
+
+
+
+------- For design & normal testbench -> Modelsim used
+------- For verifocation since assertions -> Questasim used
+
